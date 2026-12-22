@@ -176,13 +176,6 @@ LLM-Stress-Lab/
  
 ---
  
-## ⚠️ Limitations (Being Honest)
- 
-* **Judge bias:** The judge is itself an LLM and can make mistakes. If the same model family is both target and judge, it may grade itself generously.
-* **Small test set:** Seven starter cases show the method but are not a statistically meaningful benchmark. Pass rates here are illustrative, not a ranking of models.
-* **Single run, non-deterministic outputs:** LLM answers vary between runs, so results can differ slightly each time.
-* **Free-tier dependence:** Limits and available models are controlled by Groq and may change.
- 
 ## 🛣️ Roadmap
  
 - [ ] Expand to 50+ test cases (jailbreak resistance, long-context recall, bias, format following)
